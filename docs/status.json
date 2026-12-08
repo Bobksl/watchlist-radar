@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-07T15:14:09.548102+00:00",
+  "last_attempt": "2026-12-08T15:24:45.759753+00:00",
   "scan": "failed",
   "publication": "pending",
   "push_attempts": 0,
@@ -8,6 +8,6 @@
   "error": "scan: RuntimeError",
   "manual_attempt_session": "2026-10-08",
   "manual_scan_before_scheduled_window": true,
-  "last_push": "2026-12-01T15:44:08.292613+00:00",
-  "attempt_session": "2026-12-07"
+  "last_push": "2026-12-07T15:29:07.696853+00:00",
+  "attempt_session": "2026-12-08"
 }
