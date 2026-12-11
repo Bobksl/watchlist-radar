@@ -1,13 +1,13 @@
 {
-  "last_attempt": "2026-12-10T16:18:10.930033+00:00",
+  "last_attempt": "2026-12-11T15:14:07.565884+00:00",
   "scan": "failed",
   "publication": "pending",
   "push_attempts": 0,
   "last_success": "2026-10-08T14:17:51.216175+00:00",
   "run": "20261008_1012",
-  "error": "scan: RuntimeError",
+  "error": "scan: OSError",
   "manual_attempt_session": "2026-10-08",
   "manual_scan_before_scheduled_window": true,
-  "last_push": "2026-12-09T15:14:26.897962+00:00",
-  "attempt_session": "2026-12-10"
+  "last_push": "2026-12-10T16:18:24.218183+00:00",
+  "attempt_session": "2026-12-11"
 }
